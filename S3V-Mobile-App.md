@@ -7,8 +7,8 @@ High-level requirements:
 * Easy to add more links, feeds and code updates
 * Easy to manage security updates
 * Fetch the following content and data:
-1.  Meetup and event updates
-2.  Calendar updates/integration (.ics)
+    Meetup and event updates
+    Calendar updates/integration (.ics)
 3.  Newsfeeds and other content feeds and links
 4.  Discussion group feeds and replies
 5.  MailList subscription management
