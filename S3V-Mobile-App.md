@@ -36,10 +36,14 @@
 **Web/Mobile Development Links**
 
 Meetup - http://www.meetup.com/meetup_api/clients/
+
 Facebook - https://developers.facebook.com/docs/graph-api/reference/v2.1/page
+
 Twitter - http://iag.me/socialmedia/build-your-first-twitter-app-using-php-in-8-easy-steps/
 
 For Meetup, there are several applications we can use (this is faster than building our own from scratch):
 http://www.meetup.com/meetup_api/apps/
+
 For web/mobile development, there are some interesting apps here, including options for meetup information, contact lists, php to Twitter, WordPress, mobiles (Android, iPhone, Windows phone)
+
 For social media reporting, there are two apps: Leftronic (https://www.leftronic.com/) and SocialReport (http://www.socialreport.com/)
